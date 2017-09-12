@@ -7,12 +7,12 @@
 （3）删除操作
 选中需要删除的对象-Design-Delete
 选中需要删除的对象-键盘上的Delete
-（4）重命名操作
-选中需要命名的文件-Design-Rename
-选中需要命名的文件-右键-Rename
-3、session log窗口用来保存日志
-4、激活不同的窗口就会显示不同的菜单栏，方便操作
-5、原理图的放大缩小操作
-快捷键I放大，快捷键O缩小
-Ctrl+滚轮，前推，后推
-View-zoom-in 放大    View-zoom-out缩小
+（4）重命名操作  
+选中需要命名的文件-Design-Rename  
+选中需要命名的文件-右键-Rename  
+3、session log窗口用来保存日志  
+4、激活不同的窗口就会显示不同的菜单栏，方便操作  
+5、原理图的放大缩小操作  
+（1）快捷键I放大，快捷键O缩小  
+（2）Ctrl+滚轮，前推，后推  
+（3）View-zoom-in 放大    View-zoom-out缩小  
