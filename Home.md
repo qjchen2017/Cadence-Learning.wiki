@@ -1,9 +1,9 @@
 1、 画板级原理图 Desigen Entry CIS    orCAD caputure CIS   
-2、工程管理窗口
-（1）.dsn 数据库文件
-（2）原理图页面的创建
-选中原理图文件夹-Design-New Schematic Page-命名
-选中原理图文件夹-右键-New Page-命名
+2、工程管理窗口  
+（1）.dsn 数据库文件  
+（2）原理图页面的创建  
+选中原理图文件夹-Design-New Schematic Page-命名  
+选中原理图文件夹-右键-New Page-命名  
 （3）删除操作
 选中需要删除的对象-Design-Delete
 选中需要删除的对象-键盘上的Delete
