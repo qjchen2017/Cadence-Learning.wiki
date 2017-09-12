@@ -1,4 +1,4 @@
-1、 画板级原理图 Desigen Entry CIS    orCAD caputure CIS
+1、 画板级原理图 Desigen Entry CIS    orCAD caputure CIS   
 2、工程管理窗口
 （1）.dsn 数据库文件
 （2）原理图页面的创建
